@@ -1,5 +1,9 @@
 # zdistro
 
+<!-- readmeter:views -->
+![README](https://github.com/LIghtJUNction/gh-readmeter/releases/download/portfolio-readmeters/repo-1464742878.gif)![README views (estimated)](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2FLIghtJUNction%2Fgh-readmeter%2Freleases%2Fassets%2F872216219&query=%24.download_count&label=README%20%E6%9F%A5%E7%9C%8B%E6%AC%A1%E6%95%B0%EF%BC%88%E4%BC%B0%E7%AE%97%EF%BC%89&style=flat-square&labelColor=24292f&color=087f70)
+<!-- /readmeter:views -->
+
 **一个模板，连接语言构建、文件暂存和各平台的打包工具。**
 
 zdistro 把软件包拆成三个可组合步骤：先调用 Cargo、Python、npm 或你声明的构建命令；再把产物映射到统一暂存目录；最后交给目标格式的原生工具，生成包并校验。核心运行时使用 Python 3.11+ 标准库。
